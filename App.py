@@ -1,1 +1,2 @@
-print("hi kaisan ba !")
+print("hello world")
+a=input("hello:")
